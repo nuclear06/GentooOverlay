@@ -11,5 +11,5 @@ RDEPEND=acct-group/android virtual/jre
 RESTRICT=bindist mirror
 SLOT=0
 SRC_URI=https://dl.google.com/android/repository/commandlinetools-linux-13114758_latest.zip
-_eclasses_=eapi9-pipestatus	d2c134036ac31c3085aebc9147f572bd	greadme	074e3d831f92e9b73038f05bb76c9548
+_eclasses_=eapi9-pipestatus	d2c134036ac31c3085aebc9147f572bd	greadme	97db08517f5884d208c65bf80a547e93
 _md5_=ab688e5932e866f834c5203132a1bdf6

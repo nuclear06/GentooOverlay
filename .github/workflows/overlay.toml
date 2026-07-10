@@ -66,3 +66,10 @@ gentoo_deps_lang = "golang"
 gentoo_deps_tag = "v{{newver}}"
 gentoo_deps_p = "graftcp-{{newver}}"
 gentoo_deps_workdir = "local"
+
+["gui-apps/nwg-displays"]
+source = "github"
+github = "nwg-piotr/nwg-displays"
+use_latest_release = true
+prefix = "v"
+gentoo_deps_disabled = true
